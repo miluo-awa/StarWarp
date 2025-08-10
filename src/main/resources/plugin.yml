@@ -1,0 +1,16 @@
+name: StarWarp
+version: 1.0
+author: miluo
+main: com.miluo.starwarp.StarWarp
+api-version: 1.20
+commands:
+  starwarp:
+    description: Main command for StarWarp plugin
+    usage: /starwarp <create|list|tp|setprice>
+permissions:
+  starwarp.use:
+    description: Allows using StarWarp features
+    default: true
+  starwarp.admin:
+    description: Allows administrative actions for StarWarp
+    default: op
